@@ -1,6 +1,7 @@
 # DrawTheLine  
 ## 概要  
-* マウスや画面のタッチ判定を用いて画面上に線を引く機能の開発
+* マウスや画面のタッチ判定を用いて画面上に線を引く機能の開発  
+<img width="600" alt="GameScreenMovie1" src="https://github.com/Ryuki-Arai/DrawTheLine/blob/main/Picture_README/Screen_Recording_20220702-131347_DrawTheLine.gif">  
 
 ## 開発環境  
 * Unity2021.3.4f1  
