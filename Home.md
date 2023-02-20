@@ -1,7 +1,7 @@
 # DrawTheLine  
 ## 概要  
 * マウスや画面のタッチ判定を用いて画面上に線を引く機能の開発  
-パッケージのダウンロードは[こちら](https://github.com/Ryuki-Arai/DrawTheLine/blob/main/DrawTheLine.unitypackage?raw=true)  
+パッケージのダウンロードは[こちら](https://github.com/Ryuki-Arai/DrawTheLine/blob/main/UnityPackage/DrawTheLine_ver.1.0.1.unitypackage?raw=true)  
 <img width="600" alt="GameScreenMovie1" src="https://github.com/Ryuki-Arai/DrawTheLine/blob/main/Picture_README/Screen_Recording_20220702-131347_DrawTheLine.gif">  
 
 ## 開発環境  
